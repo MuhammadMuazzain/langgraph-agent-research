@@ -10,6 +10,10 @@ class AgentState(TypedDict):
     prompt: str
 
     # Store research results from each researcher
+    # tech_research: Optional[str]
+    # market_sales_research: Optional[str]
+    # sustainability_quality_research: Optional[str]
+
     tech_research: Optional[str]
     market_sales_research: Optional[str]
     sustainability_quality_research: Optional[str]

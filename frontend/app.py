@@ -21,6 +21,13 @@ if st.button("Generate Report"):
         st.info("Generating report... Please wait.")
         
         # Placeholders for updates and final report
+        # status_placeholder = st.empty()
+        # report_placeholder = st.empty()
+        
+        # status_updates = []
+        # final_report_content = None
+        # error_content = None
+
         status_placeholder = st.empty()
         report_placeholder = st.empty()
         
